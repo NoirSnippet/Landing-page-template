@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <link rel="stylesheet" href="dist/style.css">
+</head>
+
+<body class="md:block bg-indigo-300">
+    <nav
+        class="bg-blue-400 shadow-2xl flex flex-col md:flex-row md:items-center md:justify-between  px-6 py-1.5 font-medium font-serif">
+
+        <img src="img/upscalemedia-transformed (1).png" class="h-16 cursor-pointer mb-3 md:mb-0" alt="">
+
+        <ul class="flex flex-col md:flex-row items-center gap-4 md:gap-8">
+            <li class="hover:text-white"><a href="">Home</a></li>
+            <li class="hover:text-white"><a href="">About Us</a></li>
+            <li class="hover:text-white"><a href="">Course</a></li>
+            <li class="hover:text-white"><a href="">Pricing</a></li>
+            <li class="hover:text-white"><a href="">Contact</a></li>
+
+            <button
+                class="bg-cyan-400 hover:bg-indigo-600 hover:text-white px-6 py-1.5 rounded-3xl transition duration-200 border-2 border-indigo-500 hover:border-white">
+                Get Started
+            </button>
+        </ul>
+    </nav>
+
+    <main class=" min-h-screen flex flex-col md:flex-row items-center justify-around px-6 py-10 gap-10">
+
+        <div class="max-w-xl text-center md:text-left">
+            <h1 class="text-3xl sm:text-4xl md:text-6xl text-purple-950 font-serif">
+                Business <br> Landing Page
+            </h1>
+
+            <p class="py-5 font-medium font-serif">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, laboriosam rerum asperiores veniam
+                dignissimos fugit voluptas, eum, ratione eligendi aliquam omnis quod. Cum asperiores voluptatibus facere
+                natus voluptates maiores ullam.
+            </p>
+
+            <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                <button
+                    class="bg-cyan-400 hover:bg-indigo-600 hover:text-white px-6 py-2 rounded-3xl transition duration-200 border-2 border-indigo-500 hover:border-white">
+                    Buy Now!
+                </button>
+
+                <button
+                    class="bg-cyan-400 hover:bg-indigo-600 hover:text-white px-6 py-2 rounded-3xl transition duration-200 border-2 border-indigo-500 hover:border-white">
+                    Contact Us
+                </button>
+
+                <button
+                    class="relative px-6 py-2 bg-cyan-400 rounded-3xl border-2 border-indigo-500 overflow-hidden group transition-all duration-300 shadow-lg">
+                    <span class="relative z-10">More Info</span>
+                    <div
+                        class="absolute inset-0 bg-linear-to-r from-cyan-400 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <div>
+            <img src="img/upscalemedia-transformed.png" class="h-48 sm:h-60 md:h-72 p-4" alt="">
+        </div>
+
+    </main>
+
+
+</body>
+
+</html>
